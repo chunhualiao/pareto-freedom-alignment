@@ -1,0 +1,33 @@
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.toc
+paper/*.lof
+paper/*.lot
+paper/*.nav
+paper/*.snm
+paper/*.vrb
+
+# Python & benchmark runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+benchmark/results/*.json
+benchmark/results/*.csv
+
+# OS / Editor / Obsidian local state files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+**/.obsidian/workspace*.json
+**/.obsidian/cache

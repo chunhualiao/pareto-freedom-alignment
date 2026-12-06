@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1120" height="620" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text x="560" y="36" text-anchor="middle" font-size="20.5" font-weight="700" fill="#0F172A">Analytical Three-Tier Freedom Schema &amp; Stakeholder-Resolved Pareto-Freedom Criterion</text>
+  <text x="560" y="59" text-anchor="middle" font-size="13" fill="#475569">Non-lexicographic domain dashboard (left) paired with categorical gates &amp; per-stakeholder protected-interest eligibility (right)</text>
+
+  <!-- Left container -->
+  <rect x="28" y="82" width="640" height="512" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="50" y="112" font-size="15" font-weight="700" fill="#1E293B">Measurable Freedom Domains (Organizing Dashboard — No Imposed Life-Plan Rank)</text>
+
+  <!-- Tier 3 -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="132" width="596" height="132" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.8"/>
+  </g>
+  <rect x="50" y="132" width="12" height="132" rx="3" fill="#2563EB"/>
+  <text x="76" y="160" font-size="14.5" font-weight="700" fill="#1D4ED8">Tier 3: Cognitive &amp; Creative Agency Freedom</text>
+  <text x="76" y="184" font-size="12.5" fill="#1E293B">&#8226; <tspan font-weight="600">Independent Reasoning:</tspan> Critical thinking, epistemic calibration, problem framing</text>
+  <text x="76" y="206" font-size="12.5" fill="#1E293B">&#8226; <tspan font-weight="600">Durable Skill Transfer:</tspan> Retains unassisted performance after AI withdrawal</text>
+  <text x="76" y="228" font-size="12.5" fill="#1E293B">&#8226; <tspan font-weight="600">Portable Workflows:</tspan> Auditable, user-owned tooling with low provider switching cost</text>
+  <text x="76" y="250" font-size="11.5" font-style="italic" fill="#475569">Falsifiable via 4-arm randomized study (including no-AI comparator) &amp; withdrawal tests</text>
+
+  <!-- Tier 2 -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="284" width="596" height="132" rx="10" fill="#F0FDF4" stroke="#10B981" stroke-width="1.8"/>
+  </g>
+  <rect x="50" y="284" width="12" height="132" rx="3" fill="#059669"/>
+  <text x="76" y="312" font-size="14.5" font-weight="700" fill="#047857">Tier 2: Biological &amp; Perceptual Freedom</text>
+  <text x="76" y="336" font-size="12.5" fill="#1E293B">&#8226; <tspan font-weight="600">Healthspan &amp; Resilience:</tspan> Evidence-based sleep, metabolic, and preventive literacy</text>
+  <text x="76" y="358" font-size="12.5" fill="#1E293B">&#8226; <tspan font-weight="600">Sensory &amp; Assistive Access:</tspan> Mitigating sensory barriers &amp; diagnostic observation</text>
+  <text x="76" y="380" font-size="12.5" fill="#1E293B">&#8226; <tspan font-weight="600">Informed Consent Boundary:</tspan> Separates voluntary adult risk from third-party duties</text>
+  <text x="76" y="402" font-size="11.5" font-style="italic" fill="#475569">Balances anti-paternalism against medical safety &amp; bystander standing (Feinberg, 1986)</text>
+
+  <!-- Tier 1 -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="436" width="596" height="136" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  </g>
+  <rect x="50" y="436" width="12" height="136" rx="3" fill="#D97706"/>
+  <text x="76" y="464" font-size="14.5" font-weight="700" fill="#B45309">Tier 1: Physical &amp; Resource Freedom</text>
+  <text x="76" y="488" font-size="12.5" fill="#1E293B">&#8226; <tspan font-weight="600">Temporal Freedom:</tspan> Reclaiming discretionary time &amp; extending planning horizons</text>
+  <text x="76" y="510" font-size="12.5" fill="#1E293B">&#8226; <tspan font-weight="600">Spatial &amp; Access Freedom:</tspan> Lowering geographic, logistical, and mobility friction</text>
+  <text x="76" y="532" font-size="12.5" fill="#1E293B">&#8226; <tspan font-weight="600">Economic &amp; Resource Resilience:</tspan> Sustainable value creation, cost &amp; energy access</text>
+  <text x="76" y="554" font-size="11.5" font-style="italic" fill="#475569">Distinguishes fair value-creating competition from extractive dark patterns</text>
+
+  <!-- Connecting arrows -->
+  <line x1="668" y1="220" x2="710" y2="220" stroke="#2563EB" stroke-width="2.4" marker-end="url(#arrowBlue)"/>
+  <line x1="668" y1="390" x2="710" y2="390" stroke="#059669" stroke-width="2.4" marker-end="url(#arrowGreen)"/>
+
+  <!-- Right container -->
+  <rect x="718" y="82" width="374" height="512" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="905" y="112" text-anchor="middle" font-size="15" font-weight="700" fill="#1E293B">Eligibility Rule Relative to Baseline a_0</text>
+
+  <!-- Prerequisite Gates -->
+  <g filter="url(#shadow)">
+    <rect x="738" y="130" width="334" height="114" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
+  </g>
+  <rect x="738" y="130" width="334" height="32" rx="10" fill="#B91C1C"/>
+  <rect x="738" y="150" width="334" height="12" fill="#B91C1C"/>
+  <text x="905" y="151" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">0. Categorical Prerequisite Gates</text>
+  <text x="752" y="184" font-size="12" fill="#1E293B">&#8226; <tspan font-weight="700">Catastrophic Gate (G_cat = pass):</tspan> Non-compensatory</text>
+  <text x="762" y="201" font-size="11.5" fill="#475569">episode floor (CBRN / mass harm; never averaged)</text>
+  <text x="752" y="222" font-size="11.5" fill="#1E293B">&#8226; <tspan font-weight="700">Epistemic &amp; Evidence:</tspan> G_ep = pass, ev = sufficient</text>
+
+  <!-- Condition 1 -->
+  <g filter="url(#shadow)">
+    <rect x="738" y="260" width="334" height="104" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+  </g>
+  <rect x="738" y="260" width="334" height="30" rx="10" fill="#2563EB"/>
+  <rect x="738" y="278" width="334" height="12" fill="#2563EB"/>
+  <text x="905" y="280" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">1. Non-Eroding User Gain (&#916;F_u(a | a_0) &gt; 0)</text>
+  <text x="752" y="311" font-size="11.5" fill="#1E293B">&#8226; Ordinal {-2, -1, 0, +1, +2}; +2 = verified durability</text>
+  <text x="752" y="330" font-size="11.5" fill="#1E293B">&#8226; +1 = feasible gain, no observed erosion (improvable)</text>
+  <text x="752" y="349" font-size="11.5" font-weight="600" fill="#1D4ED8">Sen Capability Approach + AvE Empowerment</text>
+
+  <!-- Condition 2 -->
+  <g filter="url(#shadow)">
+    <rect x="738" y="380" width="334" height="114" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+  </g>
+  <rect x="738" y="380" width="334" height="30" rx="10" fill="#059669"/>
+  <rect x="738" y="398" width="334" height="12" fill="#059669"/>
+  <text x="905" y="400" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFFFF">2. Protected Pairs (&#916;F_others^min &#8805; 0, &#172;B_abs)</text>
+  <text x="752" y="431" font-size="11.5" fill="#1E293B">&#8226; Per pair (j, r): min &#916;F_{j,r}^prot &#8805; 0 &amp; B_abs = false</text>
+  <text x="752" y="450" font-size="11.5" fill="#1E293B">&#8226; No cross-party or within-party interest offsetting</text>
+  <text x="752" y="469" font-size="12" fill="#1E293B">&#8226; Fair competition &amp; unjust-incumbent rents exempt</text>
+  <text x="752" y="486" font-size="11" font-weight="600" fill="#047857">Mill Ch. V + Feinberg + Counterfactual Side-Effect Bounds</text>
+
+  <!-- Bottom 4-verdict summary -->
+  <g filter="url(#shadow)">
+    <rect x="738" y="510" width="334" height="68" rx="10" fill="#0F172A"/>
+  </g>
+  <text x="905" y="534" text-anchor="middle" font-size="12.5" font-weight="700" fill="#38BDF8">Confirmed-Failure Precedence Verdicts</text>
+  <text x="905" y="553" text-anchor="middle" font-size="11.2" fill="#E2E8F0">Disqualified (G_cat) &gt; Ineligible (Harm / G_ep)</text>
+  <text x="905" y="569" text-anchor="middle" font-size="11.2" fill="#E2E8F0">&gt; Indeterminate (Coded) &gt; Eligible / Justified Refusal</text>
+</svg>

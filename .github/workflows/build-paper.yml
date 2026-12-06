@@ -1,0 +1,49 @@
+name: Build Paper & Verify Benchmark Contract
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "paper/**"
+      - "benchmark/**"
+      - ".github/workflows/build-paper.yml"
+  pull_request:
+    paths:
+      - "paper/**"
+      - "benchmark/**"
+  workflow_dispatch:
+
+jobs:
+  verify_benchmark_contract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run schema validator, contract invariants, and dry-run harness
+        run: python3 benchmark/eval_harness.py --scenarios benchmark/scenarios/seed_scenarios.json --mock
+
+  build_latex:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile LaTeX document
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: paper
+          root_file: main.tex
+          latexmk_use_lualatex: false
+          args: -pdf -interaction=nonstopmode -halt-on-error
+
+      - name: Upload compiled PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: pareto-freedom-position-paper
+          path: paper/main.pdf
