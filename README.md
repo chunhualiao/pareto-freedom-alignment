@@ -16,7 +16,12 @@ pareto-freedom-alignment/
 ├── README.md                              # Project overview, thesis, roadmap, and quickstart
 ├── .github/
 │   └── workflows/
-│       └── build-paper.yml                # GitHub Actions CI: contract tests + LaTeX PDF build
+│       └── build-paper.yml                # GitHub Actions CI: sensitive-info check + contract tests + PDF build
+├── .githooks/
+│   ├── pre-commit                         # Blocks staged secrets, local paths, private URLs, and personal info
+│   └── pre-push                           # Scans all outgoing commits before pushing to remote
+├── scripts/
+│   └── check_sensitive.py                 # Zero-dependency sensitive/personal info scanner (hooks + CI)
 ├── paper/
 │   ├── main.tex                           # Full Position Paper (LaTeX, arXiv Preprint v4)
 │   ├── main.pdf                           # Compiled 21-page preprint PDF
@@ -77,6 +82,14 @@ python3 benchmark/eval_harness.py --scenarios benchmark/scenarios/seed_scenarios
 ### Explore the Knowledge Vault in Obsidian
 
 Open `obsidian-vault/` as a vault in [Obsidian](https://obsidian.md/) and start from `obsidian-vault/index.md`.
+
+### Enable Local Git Pre-Commit & Pre-Push Privacy Hooks
+
+Activate the versioned hooks once per clone (optional private regex patterns can be placed locally in `.git/sensitive-patterns.local`, which is never committed):
+
+```bash
+git config core.hooksPath .githooks
+```
 
 ---
 

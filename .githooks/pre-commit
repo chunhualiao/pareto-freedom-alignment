@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+# Pre-commit hook: block commits containing secrets, local paths, private URLs, or personal info.
+set -eu
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+exec python3 "$REPO_ROOT/scripts/check_sensitive.py" --staged
